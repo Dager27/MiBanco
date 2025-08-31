@@ -1,0 +1,17 @@
+# Archivos de compilación
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# Configuración de CLion
+.idea/
+
+# Archivos de sistema
+.DS_Store
